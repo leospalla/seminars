@@ -23,8 +23,6 @@ Based on the original OPERA publications (Versions 1–5), the seminar reconstru
 
 ## References
 
-## References
-
 1. **OPERA Collaboration**, *Measurement of the neutrino velocity with the OPERA detector in the CNGS beam*, arXiv:1109.4897 (2011).  
    [arXiv:1109.4897 — original preprint](https://arxiv.org/abs/1109.4897v1)
 
